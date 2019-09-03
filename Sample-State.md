@@ -35,6 +35,20 @@
         cartedSneakerIds: [2, 7, 16],
       }
     },
+    shoppingCartItems: {
+      42: {
+        userID: 25,
+        listingID: 472,
+      },
+      43: {
+        userID: 14,
+        listingID: 557,
+      },
+      44: {
+        userID: 19,
+        listingID: 321,
+      }
+    },
     shoppingCart: {
       10: {
         userID: 25,
@@ -49,4 +63,4 @@
     login: ["Incorrect username/password combination"]
   },
   session: { currentUserId: 25 }
-}```
+}
