@@ -1,6 +1,6 @@
-Welcome to the Ibex wiki!
+Welcome to the IBEX wiki!
 
-# Ibex Design Documents
+# IBEX Design Documents
 
 * [MVP List](https://github.com/mdhamija94/Ibex/wiki/MVP-List)
 * [Schema](https://github.com/mdhamija94/Ibex/wiki/Schema)
