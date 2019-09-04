@@ -45,6 +45,10 @@
   </tr>
 </table>
 
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
 ## `sneakers`
 
 <table>
@@ -74,39 +78,34 @@
     <td>not null, indexed(?), unique</td>
   </tr>
   <tr>
-    <td>img_url</td>
-    <td>string</td> 
-    <td>not null, indexed(?), unique(?)</td>
-  </tr>
-  <tr>
     <td>release_date</td>
     <td>datetime</td> 
-    <td>not null (is "---" not null?)</td>
+    <td>not null, default: "-"</td>
   </tr>
   <tr>
     <td>colorway</td>
     <td>string</td> 
-    <td>not null (is "---" not null?)</td>
+    <td>not null, default: "-"</td>
   </tr>
   <tr>
     <td>brand</td>
     <td>string</td> 
-    <td>not null, indexed(?)</td>
+    <td>not null, default: "-", indexed(?)</td>
   </tr>
   <tr>
     <td>silhouette</td>
     <td>string</td> 
-    <td>not null, indexed(?)</td>
+    <td>not null, default: "-", indexed(?)</td>
   </tr>
   <tr>
     <td>technology</td>
     <td>string</td> 
-    <td>not null (is "---" not null?)</td>
+    <td>not null, default: "-"</td>
   </tr>
   <tr>
     <td>designer</td>
     <td>string</td> 
-    <td>not null (is "---" not null?)</td>
+    <td>not null, default: "-"</td>
   </tr>
   <tr>
     <td>created_at</td>
@@ -119,6 +118,8 @@
     <td>not null</td>
   </tr>
 </table>
+
+* index on `name, unique: true`
 
 ## `listings`
 
@@ -140,7 +141,7 @@
   </tr>
   <tr>
     <td>size</td>
-    <td>float (?)</td> 
+    <td>float</td> 
     <td>not null</td>
   </tr>
   <tr>
@@ -165,40 +166,7 @@
   </tr>
 </table>
 
-## `shopping_cart_items`
-
-<table>
-  <tr>
-    <th>column name</th>
-    <th>data type</th> 
-    <th>details</th>
-  </tr>
-  <tr>
-    <td>id</td>
-    <td>integer</td> 
-    <td>not null, primary key</td>
-  </tr>
-  <tr>
-    <td>listing_id</td>
-    <td>integer</td> 
-    <td>not null, indexed</td>
-  </tr>
-  <tr>
-    <td>cart_id</td>
-    <td>integer</td> 
-    <td>not null, indexed</td>
-  </tr>
-  <tr>
-    <td>created_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>updated_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-  </tr>
-</table>
+* index on `sneaker_id`
 
 ## `shopping_cart`
 
@@ -216,12 +184,12 @@
   <tr>
     <td>user_id</td>
     <td>integer</td> 
-    <td>not null, indexed, unique(?)</td>
+    <td>not null, indexed, scoped unique</td>
   </tr>
   <tr>
-    <td>???</td>
-    <td>???</td> 
-    <td>>???</td>
+    <td>listing_id</td>
+    <td>integer</td> 
+    <td>not null, indexed, scoped unique</td>
   </tr>
   <tr>
     <td>created_at</td>
@@ -234,3 +202,7 @@
     <td>not null</td>
   </tr>
 </table>
+
+* `user_id` references `users`
+* `sneaker_id` references `sneakers`
+* index on `[:user_id, :sneaker_id], unique: true`
