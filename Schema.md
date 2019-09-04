@@ -79,7 +79,7 @@
   </tr>
   <tr>
     <td>release_date</td>
-    <td>datetime</td> 
+    <td>date</td> 
     <td>not null, default: "-"</td>
   </tr>
   <tr>
