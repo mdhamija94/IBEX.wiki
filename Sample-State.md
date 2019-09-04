@@ -6,9 +6,20 @@
         name: "Air Jordan 1 Retro High OG 'Obsidian'",
         description: "Description text here",
         sku: 555088 140,
-        img_url: "http://aws.img.url.secure.link.com",
         release_date: "2019-08-31",
-        colorway: "SAIL/OBSIDIAN-UNIVERSITY BLUE",
+        colorway: "Sail/Obsidian-University Blue",
+        brand: "Air Jordan",
+        silhouette: "Air Jordan 1",
+        technology: "Air",
+        designer: "Peter Moore"
+      },
+      2: {
+        id: 1,
+        name: "Air Jordan 1 Retro High OG 'Banned' 2016",
+        description: "Description text here",
+        sku: 555088 001,
+        release_date: "2016-09-03",
+        colorway: "Black/Varsity Red-White",
         brand: "Air Jordan",
         silhouette: "Air Jordan 1",
         technology: "Air",
@@ -23,36 +34,46 @@
         price: 250,
         condition: "New"     
       },
+    listings: {
+      31: {
+        id: 31,
+        sneaker_id: 2,
+        size: 9.0,
+        price: 740,
+        condition: "New"     
+      },
     users: {
       11: {
         id: 11,
         username: "sneakerboi420",
-        cartedSneakerIds: [1, 3, 12, 42],        
+        shoppingCartItems: [74, 31, 83],        
       },
       25: {
         id: 25,
         username: "dunksnotdead",
-        cartedSneakerIds: [2, 7, 16],
-      }
-    },
-    shoppingCartItems: {
-      42: {
-        userID: 25,
-        listingID: 472,
-      },
-      43: {
-        userID: 14,
-        listingID: 557,
-      },
-      44: {
-        userID: 19,
-        listingID: 321,
+        shoppingCartItems: [42, 31],
       }
     },
     shoppingCart: {
-      10: {
+      27: {
         userID: 25,
-        shoppingCartItems: [42, 76, 91],
+        listingID: 42,
+      },
+      28: {
+        userID: 25,
+        listingID: 31,
+      },
+      29: {
+        userID: 11,
+        listingID: 74,
+      }
+      30: {
+        userID: 11,
+        listingID: 31,
+      }
+      31: {
+        userID: 11,
+        listingID: 83,
       }
     }
   },
