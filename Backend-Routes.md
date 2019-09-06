@@ -11,8 +11,8 @@
 
 ### `session`
 
-* `POST /api/session - log in`
-* `DELETE /api/session - log out`
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
 
 ### `sneakers`
 * `GET /api/sneakers` - returns relevant sneakers (filtered by data/params)
