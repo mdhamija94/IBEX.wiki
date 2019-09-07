@@ -11,16 +11,16 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/`
   * `Splash`
 * `login`
-  * `LoginForm`
+  * `LoginFormComponent`
 * `signup`
-  * `SignupForm`
+  * `SignupFormComponent`
 * `/sneakers/:sneakerId`
-  * `ProductComponent`
-  * `ListingIndex`
-    * `ListingIndexItem`
-* `/sneakers/:sneakerId/listing/:listingId`
-  * `ListingComponent`
-    * `ListingIndexItem`
+  * `SneakerComponent`
+  * `ListingIndexComponent`
+    * `ListingIndexItemComponent`
 * `/cart`
   * `CartComponent`
-  * `ListingIndexItem`s
+     * `CartIndexComponent`
+     * `CartItemsComponent`
+* `/styles`
+  * `StyleComponent`
