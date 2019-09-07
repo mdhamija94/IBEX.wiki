@@ -4,15 +4,21 @@ IBEX, a GOAT clone, is the global e-commerce destination for highly sought after
 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
-3. Sneaker Listings
-* Each individual Sneaker available on the site will have a product page with images and details where listings of available sizes can be added to cart
+* Users can't use certain features without logging in (any cart-related functionality)
+3. Sneakers and Listings
+* Each Sneaker on the sit has a product page with an image, description, and additional details
+* Each Sneaker's product page will has listings of available sizes
+* An index of sneakers is displayed on the site and styled adequately
 4. Search
-* From any page on the site, the user will be able to search for a sneaker by name
+* From any page on the site, sneakers are searchable by name
+* Search results can be sorted on certain parameters
+* Search and sort functionality are styled adequately
 5. Shopping Cart
-* Users can add a listing from a product page to their cart
+* Users can add and remove listings from their cart
 * Users can view their shopping cart which contains all of the added listings
-* Users can delete listings from their shopping cart
+* Shopping cart is styled adequately
 6. 'Styles' Page
-* The 'Styles' Page allows users to view photos from other users showing how they’re wearing their latest IBEX purchase
+* Users can view a gallery of photos from other users showing how they're wearing their latest IBEX purchase
+* Users can discover new sneakers via gallery photos that link to product pages
+* As one would expect, the 'Styles' page is styled adequately
 7. Production README
