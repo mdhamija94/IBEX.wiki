@@ -1,11 +1,11 @@
-```{
+```js {
   entities: {
     sneakers: {
       1: {
         id: 1,
         name: "Air Jordan 1 Retro High OG 'Obsidian'",
         description: "Description text here",
-        sku: 555088 140,
+        sku: "555088 140",
         release_date: "2019-08-31",
         colorway: "Sail/Obsidian-University Blue",
         brand: "Air Jordan",
@@ -17,7 +17,7 @@
         id: 1,
         name: "Air Jordan 1 Retro High OG 'Banned' 2016",
         description: "Description text here",
-        sku: 555088 001,
+        sku: "555088 001",
         release_date: "2016-09-03",
         colorway: "Black/Varsity Red-White",
         brand: "Air Jordan",
@@ -45,13 +45,15 @@
     users: {
       11: {
         id: 11,
-        username: "sneakerboi420",
-        shoppingCartItems: [74, 31, 83],        
+        email: "dunksnotdead@goat.com"        
       },
       25: {
         id: 25,
-        username: "dunksnotdead",
-        shoppingCartItems: [42, 31],
+        email: "mj@goat.com"
+      },
+      37: {
+        id: 37,
+        email: "mambamentality@goat.com"
       }
     },
     shoppingCart: {
@@ -77,11 +79,11 @@
       }
     }
   },
+  session: { currentUserId: 25 },
   ui: {
     loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"]
-  },
-  session: { currentUserId: 25 }
+  }
 }
