@@ -14,11 +14,6 @@
     <td>not null, primary key</td>
   </tr>
   <tr>
-    <td>username</td>
-    <td>string</td> 
-    <td>not null, indexed, unique</td>
-  </tr>
-  <tr>
     <td>email</td>
     <td>string</td> 
     <td>not null, indexed, unique</td>
@@ -75,7 +70,7 @@
   <tr>
     <td>sku</td>
     <td>string</td> 
-    <td>not null, indexed(?), unique</td>
+    <td>not null, indexed, unique</td>
   </tr>
   <tr>
     <td>release_date</td>
@@ -90,22 +85,22 @@
   <tr>
     <td>brand</td>
     <td>string</td> 
-    <td>not null, default: "-", indexed(?)</td>
+    <td>not null, default: "-", indexed</td>
   </tr>
   <tr>
     <td>silhouette</td>
     <td>string</td> 
-    <td>not null, default: "-", indexed(?)</td>
+    <td>not null, default: "-", indexed</td>
   </tr>
   <tr>
     <td>technology</td>
     <td>string</td> 
-    <td>not null, default: "-"</td>
+    <td>not null, default: "-", indexed</td>
   </tr>
   <tr>
     <td>designer</td>
     <td>string</td> 
-    <td>not null, default: "-"</td>
+    <td>not null, default: "-", indexed</td>
   </tr>
   <tr>
     <td>created_at</td>
@@ -120,6 +115,8 @@
 </table>
 
 * index on `name, unique: true`
+* index on `sku, unique: true`
+* index on `brand, silhouette, technology, designer`
 
 ## `listings`
 
@@ -204,5 +201,7 @@
 </table>
 
 * `user_id` references `users`
-* `sneaker_id` references `sneakers`
-* index on `[:user_id, :sneaker_id], unique: true`
+* `listing_id` references `sneakers`
+* index on `:user_id`
+* index on `:listing_id`
+* index on `[:user_id, :listing_id], unique: true`
