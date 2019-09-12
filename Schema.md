@@ -40,7 +40,6 @@
   </tr>
 </table>
 
-* index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
@@ -147,11 +146,6 @@
     <td>not null</td>
   </tr>
   <tr>
-    <td>condition</td>
-    <td>string</td> 
-    <td>default: "New"</td>
-  </tr>
-  <tr>
     <td>created_at</td>
     <td>datetime</td> 
     <td>not null</td>
@@ -201,7 +195,7 @@
 </table>
 
 * `user_id` references `users`
-* `listing_id` references `sneakers`
+* `listing_id` references `listings`
 * index on `:user_id`
 * index on `:listing_id`
 * index on `[:user_id, :listing_id], unique: true`
