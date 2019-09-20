@@ -159,7 +159,7 @@
 
 * index on `sneaker_id`
 
-## `shopping_cart`
+## `cart_items`
 
 <table>
   <tr>
